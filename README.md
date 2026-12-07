@@ -1,12 +1,12 @@
                                                                                                               
- mmmmmm                        mm                               mmmm   mm                                  mm 
+```text
  ##""""#m                      ##                    ##       ##""""#  ##                                  ## 
  ##    ##   m####m    m#####m  ## m##"    m####m   #######   ##"       ##m####m   m####m    ##m####   m###m## 
  ######"   ##"  "##  ##"    "  ##m##     ##mmmm##    ##      ##        ##"   ##  ##"  "##   ##"      ##"  "## 
  ##        ##    ##  ##        ##"##m    ##""""""    ##      ##m       ##    ##  ##    ##   ##       ##    ## 
  ##        "##mm##"  "##mmmm#  ##  "#m   "##mmmm#    ##mmm    ##mmmm#  ##    ##  "##mm##"   ##       "##mm### 
  ""          """"      """""   ""   """    """""      """"      """"   ""    ""    """"     ""         """ "" 
-                                                                                                              
+```                                                                                                             
                                                                                                               
 PocketChord is a small MIDI controller for playing chords, in-key melodies, and normal piano notes on a computer. I wanted to be able to pick a key and try out a melody/chord progression when I was on the go, without having to stop and work out all the notes first. In chord mode (C), the first seven buttons each play a chord in that key. In in-key mode (IK), those same buttons play one note each. Piano mode gives me all twelve notes, and the OLED screen tells me what I picked.
 Watch the PocketChord project demo on YouTube
