@@ -135,7 +135,7 @@ void checkKeyboardMode() {
       stopAllNotes();
       keyboardMode = keyboardMode + 1;
       if (keyboardMode > 2) {
-        keyboardMode = 0;
+        keyboardMode = 0; //This just loops back between the 3 modes
       }
       displayChanged = 1;
     }
@@ -155,11 +155,11 @@ void checkKeyboardMode() {
 void sendScaleNote(int degree, int noteOn) {
   int note = 60 + tonic;
   if (degree >= 14) {
-    degree = degree - 14;
+    degree = degree - 14; //basically this is two octives up protection, where if a notes is +2 octives above original, shift it back down to find position within the key signature, then push it back up for midi out
     note = note + 24;
   } else if (degree >= 7) {
     degree = degree - 7;
-    note = note + 12;
+    note = note + 12;  //basically this is one octive up protection, where if a notes is +2 octives above original, shift it back down to find position within the key signature, then push it back up for midi out
   }
 
   if (degree == 1) {
@@ -176,8 +176,8 @@ void sendScaleNote(int degree, int noteOn) {
     note = note + 11;
   }
 
-  if (scaleMode == 1) {
-    if (degree == 2 or degree == 5 or degree == 6) {
+  if (scaleMode == 1) { 
+    if (degree == 2 or degree == 5 or degree == 6) { //Moves major intervals down to natural minor if minor key mode is true
       note = note - 1;
     }
   }
